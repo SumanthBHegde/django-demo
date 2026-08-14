@@ -1,0 +1,18 @@
+{% extends "members/master.html" %}
+
+{% block title %}Members{% endblock %}
+
+{% block content %}
+  <h1>Members</h1>
+  <ul>
+    {% for mymember in all_members %}
+      <li>
+        <a href="{% url 'details' mymember.id %}">
+          {{ mymember.firstname }} {{ mymember.lastname }}
+        </a>
+      </li>
+    {% empty %}
+      <li>No members found.</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

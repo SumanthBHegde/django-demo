@@ -1,0 +1,44 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+myworld/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+*.db
+
+# Local environment / secrets
+.env
+.env.*
+.local
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build / coverage / test artifacts
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# Static/media uploads
+media/
+staticfiles/
+
+# Pip install cache
+pip-wheel-metadata/
