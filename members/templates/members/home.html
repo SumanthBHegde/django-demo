@@ -1,0 +1,9 @@
+{% extends "members/master.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+  <h1>My Tennis Club</h1>
+  <p>Welcome to the club site. Use the navigation above to browse members and view their details.</p>
+  <p><a href="{% url 'members' %}">View members</a></p>
+{% endblock %}
